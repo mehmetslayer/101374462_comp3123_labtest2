@@ -1,8 +1,8 @@
 # Weather Forecast – COMP 3123 Lab Test 2
 
-**Student ID:** 101374462
-**Live demo:** https://101374462-comp3123-labtest2.vercel.app
-**Repository:** https://github.com/mehmetslayer/101374462_comp3123_labtest2
+- **Student ID:** 101374462
+- **Live demo:** https://101374462-comp3123-labtest2.vercel.app
+- **Repository:** https://github.com/mehmetslayer/101374462_comp3123_labtest2
 
 A React weather app that shows the current weather and a short daily forecast for any city. Users can search by city, pick a quick city, and switch between °C and °F. The background theme changes with the current weather condition (clear, clouds, rain, storm, snow, night).
 
