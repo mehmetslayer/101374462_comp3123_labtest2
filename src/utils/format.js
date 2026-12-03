@@ -24,13 +24,18 @@ export const convertTemp = (celsius, unit) =>
 
 export const capitalize = (text) => text.replace(/\b\w/g, (c) => c.toUpperCase())
 
+const THEMES = {
+  Clear: 'theme-clear',
+  Clouds: 'theme-clouds',
+  Rain: 'theme-rain',
+  Drizzle: 'theme-rain',
+  Thunderstorm: 'theme-storm',
+  Snow: 'theme-snow',
+}
+
 export const themeFor = (weather) => {
   if (!weather) return 'theme-default'
   const { main, icon } = weather.weather[0]
   if (icon.endsWith('n')) return 'theme-night'
-  const themes = {
-    Clear: 'theme-clear',
-    Clouds: 'theme-clouds',
-    Rain: 'theme-rain',
-    Drizzle: 'theme-rain',
-    Thunderstorm:
+  return THEMES[main] || 'theme-mist'
+}
